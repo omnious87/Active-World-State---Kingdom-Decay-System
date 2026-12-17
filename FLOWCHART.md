@@ -1,4 +1,4 @@
-'''mermaid
+```mermaid
 flowchart TD
     %% Global Server Logic
     subgraph ServerCycle["Daily Server Reset Check"]
@@ -52,4 +52,4 @@ flowchart TD
         FrozenCounter --> HandoverCheck{"X Unique Players Reach F3?"}
         HandoverCheck -->|Yes| DeSpawnNPCs["NPCs De-spawn -> Decay Counter Activates"]
     end
-'''
+```
